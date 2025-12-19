@@ -4,16 +4,14 @@
     {
       "alignment": "left",
      "segments": [
-        {
-          "background": "#29315A",
-          "foreground": "#3EC669",
-          "leading_diamond": "\ue0b6",
+         {
+          "foreground": "#0CA0D8",
           "options": {
-            "style": "mixed"
+            "folder_separator_icon": "/",
+            "style": "full"
           },
-          "style": "diamond",
-          "template": "\ue5ff {{ .Path }}",
-          "trailing_diamond": "\ue0b4",
+          "style": "plain",
+          "template": " \uf07b {{ .Path }} ",
           "type": "path"
         },
         {
