@@ -5,13 +5,13 @@
       "alignment": "left",
      "segments": [
       {
-          "foreground": "#45F1C2",
+          "foreground": "#39FF14",
           "style": "plain",
           "template": "\ueb99 {{ .UserName }} on",
           "type": "session"
         },
          {
-          "foreground": "#0CA0D8",
+          "foreground": "#7B2CFF",
           "options": {
             "folder_separator_icon": "/",
             "style": "full"
@@ -21,7 +21,7 @@
           "type": "path"
         },
         {
-          "background": "#C9A24D",
+          "background": "#6B7280",
           "foreground": "#F5F5F0",
           "foreground_templates": [
             "{{ if or (.Working.Changed) (.Staging.Changed)}}{{ end }}",
@@ -105,7 +105,7 @@
       "newline": true,
       "segments": [
         {
-          "foreground": "#f063ca",
+          "foreground": "#e47e17",
           "style": "plain",
           "template": "#",
           "type": "text"
